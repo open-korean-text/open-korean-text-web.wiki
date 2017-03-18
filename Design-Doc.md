@@ -22,4 +22,4 @@ Textbox + button: provide all the following processes.
 
 ## Server/Deploy
 
-* Heroko
+* Heroku
